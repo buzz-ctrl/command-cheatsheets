@@ -64,7 +64,7 @@ Expand-Archive -LiteralPath "$HOME\Downloads\archive.zip" -DestinationPath .
 Run from the parent directory of the existing `command-cheatsheets` folder. Commit or back up local changes first. The update archive contains the top-level repository folder.
 
 ```powershell
-Expand-Archive -LiteralPath "$HOME\Downloads\command-cheatsheets-powershell.zip" -DestinationPath . -Force
+Expand-Archive -LiteralPath "$HOME\Downloads\command-cheatsheets-powershell-scp.zip" -DestinationPath . -Force
 Set-Location .\command-cheatsheets
 ```
 
@@ -93,7 +93,7 @@ Get-Help Compress-Archive -Full
 ## References and validation
 
 - Local PowerShell help: `Get-Help Expand-Archive -Full` and `Get-Help Compress-Archive -Full`.
-- Related: [Linux ZIP & UNZIP](../linux/zip-unzip.md), [SCP](../networking/scp.md).
+- Related: [Linux ZIP & UNZIP](../linux/zip-unzip.md), [SCP — including PowerShell examples](../networking/scp.md#powershell-windows).
 - Syntax reviewed; no PowerShell executable was available for runtime testing.
 
 ---
