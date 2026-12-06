@@ -9,6 +9,8 @@
 5. Flag destructive actions and document safe checks or alternatives. Never commit secrets, private data, or sensitive outputs.
 6. Update the README index when a sheet is added or moved. Verify links before committing.
 
+For cross-platform tools such as SCP, keep one canonical sheet and provide shell-specific examples where paths or quoting differ.
+
 Short command references may combine installation, syntax, verification and precautions into concise sections, provided the essential information is retained.
 
 ## Review checklist
