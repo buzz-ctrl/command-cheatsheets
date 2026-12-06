@@ -3,6 +3,8 @@
 > Platform: <OS / implementation>  
 > Verification: <tested version, date, scope; or not tested>
 
+<!-- Keep the sheet concise; combine or omit non-applicable sections. Remove this comment before publishing. -->
+
 ## Purpose
 
 <What the command does and when to use it.>

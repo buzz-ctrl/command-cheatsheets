@@ -9,6 +9,8 @@
 5. Flag destructive actions and document safe checks or alternatives. Never commit secrets, private data, or sensitive outputs.
 6. Update the README index when a sheet is added or moved. Verify links before committing.
 
+Short command references may combine installation, syntax, verification and precautions into concise sections, provided the essential information is retained.
+
 ## Review checklist
 
 - [ ] Scope, prerequisites and platform are clear.
@@ -21,8 +23,8 @@
 ## Commit examples
 
 ```bash
-git add README.md cheatsheets/linux/zip-unzip.md
-git commit -m "docs(linux): add ZIP and UNZIP cheat sheet"
+git add README.md cheatsheets/powershell/zip-unzip.md
+git commit -m "docs(powershell): add ZIP and UNZIP cheat sheet"
 ```
 
 For corrections, use `docs(<category>): fix <topic>`; for new sheets, use `docs(<category>): add <topic> cheat sheet`.

@@ -11,21 +11,23 @@ Find reliable commands quickly without searching through old notes or memorizing
 | Category | Cheat sheet | Scope |
 | --- | --- | --- |
 | Linux | [ZIP & UNZIP](cheatsheets/linux/zip-unzip.md) | Create, inspect, extract and verify ZIP archives |
+| Networking | [SCP](cheatsheets/networking/scp.md) | Securely transfer files and directories over SSH |
+| PowerShell | [ZIP & UNZIP](cheatsheets/powershell/zip-unzip.md) | Create and extract ZIP archives with PowerShell |
 
-## Planned categories
+## Categories and future topics
 
 | Directory | Topics |
 | --- | --- |
 | `cheatsheets/linux/` | Filesystem, permissions, processes, systemd, archives |
 | `cheatsheets/containers/` | Docker, Docker Compose |
 | `cheatsheets/version-control/` | Git, GitHub CLI |
-| `cheatsheets/networking/` | SSH, Tailscale, IP, DNS, curl |
+| `cheatsheets/networking/` | SCP, SSH, Tailscale, IP, DNS, curl |
 | `cheatsheets/databases/` | PostgreSQL, MySQL |
 | `cheatsheets/cybersecurity/` | Nmap, OpenSSL, security utilities |
 | `cheatsheets/virtualization/` | KVM, virsh, libvirt |
-| `cheatsheets/powershell/` | PowerShell and Windows administration |
+| `cheatsheets/powershell/` | ZIP archives, PowerShell and Windows administration |
 
-These are planned topics, not a claim that the corresponding sheets already exist.
+The index above lists available sheets; other topics in this table are planned.
 
 ## How to use this repository
 
@@ -39,4 +41,4 @@ This repository follows a lightweight Docs as Code workflow and uses the referen
 
 ## Documentation attribution
 
-The initial repository structure, documentation conventions, template and ZIP/UNZIP reference were prepared with **Project Documentation OS**, using its Knowledge Management and Technical Documentation workflows, followed by its documentation quality gate. This is a methodology attribution, not an external certification.
+The initial repository structure, documentation conventions, template and the Linux ZIP/UNZIP, SCP and PowerShell ZIP/UNZIP references were prepared with **Project Documentation OS**, using its Knowledge Management and Technical Documentation workflows, followed by its documentation quality gate. This is a methodology attribution, not an external certification.
